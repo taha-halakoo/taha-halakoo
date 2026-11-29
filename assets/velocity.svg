@@ -6,9 +6,8 @@
 <text x="67.0" y="154.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="end">261</text>
 <line x1="74" y1="74.0" x2="792" y2="74.0" stroke="#FFC93C" stroke-opacity="0.08"/>
 <text x="67.0" y="78.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="end">523</text>
-<rect x="81.6" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A"><animate attributeName="height" from="0" to="0.9" dur="0.7s" begin="0.20s" fill="freeze"/><animate attributeName="y" from="226" to="225.1" dur="0.7s" begin="0.20s" fill="freeze"/></rect>
+<rect x="81.6" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A"><animate attributeName="height" from="0" to="0.0" dur="0.7s" begin="0.20s" fill="freeze"/><animate attributeName="y" from="226" to="226.0" dur="0.7s" begin="0.20s" fill="freeze"/></rect>
 <text x="101.6" y="245.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle">Nov</text>
-<text x="101.6" y="217.1" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.4s" fill="freeze"/>3</text>
 <rect x="136.8" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A"><animate attributeName="height" from="0" to="4.9" dur="0.7s" begin="0.25s" fill="freeze"/><animate attributeName="y" from="226" to="221.1" dur="0.7s" begin="0.25s" fill="freeze"/></rect>
 <text x="156.8" y="245.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle">Dec</text>
 <text x="156.8" y="213.1" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.95s" dur="0.4s" fill="freeze"/>17</text>
@@ -43,9 +42,9 @@
 <rect x="689.2" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A"><animate attributeName="height" from="0" to="34.9" dur="0.7s" begin="0.75s" fill="freeze"/><animate attributeName="y" from="226" to="191.1" dur="0.7s" begin="0.75s" fill="freeze"/></rect>
 <text x="709.2" y="245.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle">Oct</text>
 <text x="709.2" y="183.1" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.45s" dur="0.4s" fill="freeze"/>120</text>
-<rect x="744.4" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A" fill-opacity="0.35" stroke="#8A6A0A" stroke-dasharray="3 3"><animate attributeName="height" from="0" to="35.5" dur="0.7s" begin="0.80s" fill="freeze"/><animate attributeName="y" from="226" to="190.5" dur="0.7s" begin="0.80s" fill="freeze"/></rect>
+<rect x="744.4" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A" fill-opacity="0.35" stroke="#8A6A0A" stroke-dasharray="3 3"><animate attributeName="height" from="0" to="36.3" dur="0.7s" begin="0.80s" fill="freeze"/><animate attributeName="y" from="226" to="189.7" dur="0.7s" begin="0.80s" fill="freeze"/></rect>
 <text x="764.4" y="245.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle">Nov</text>
-<text x="764.4" y="182.5" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.50s" dur="0.4s" fill="freeze"/>122</text>
+<text x="764.4" y="181.7" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.50s" dur="0.4s" fill="freeze"/>125</text>
 <text x="764.4" y="260.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#8A6A0A" text-anchor="middle">MTD</text>
 <line x1="74" y1="226" x2="792" y2="226" stroke="#FFC93C" stroke-opacity="0.2"/>
 <rect x="0" y="0" width="120" height="282" fill="url(#swhvl)" pointer-events="none"><animate attributeName="x" values="-120;820" dur="7.5s" repeatCount="indefinite"/></rect>
