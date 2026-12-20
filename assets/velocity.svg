@@ -6,9 +6,9 @@
 <text x="67.0" y="154.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="end">261</text>
 <line x1="74" y1="74.0" x2="792" y2="74.0" stroke="#FFC93C" stroke-opacity="0.08"/>
 <text x="67.0" y="78.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="end">523</text>
-<rect x="81.6" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A"><animate attributeName="height" from="0" to="2.9" dur="0.7s" begin="0.20s" fill="freeze"/><animate attributeName="y" from="226" to="223.1" dur="0.7s" begin="0.20s" fill="freeze"/></rect>
+<rect x="81.6" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A"><animate attributeName="height" from="0" to="0.9" dur="0.7s" begin="0.20s" fill="freeze"/><animate attributeName="y" from="226" to="225.1" dur="0.7s" begin="0.20s" fill="freeze"/></rect>
 <text x="101.6" y="245.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle">Dec</text>
-<text x="101.6" y="215.1" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.4s" fill="freeze"/>10</text>
+<text x="101.6" y="217.1" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.4s" fill="freeze"/>3</text>
 <rect x="136.8" y="226" width="40.0" height="0" rx="3" fill="#8A6A0A"><animate attributeName="height" from="0" to="1.7" dur="0.7s" begin="0.25s" fill="freeze"/><animate attributeName="y" from="226" to="224.3" dur="0.7s" begin="0.25s" fill="freeze"/></rect>
 <text x="156.8" y="245.0" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle">Jan</text>
 <text x="156.8" y="216.3" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#5F6672" text-anchor="middle" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.95s" dur="0.4s" fill="freeze"/>6</text>
